@@ -10,6 +10,8 @@ cargo run --release -- 12345 10
 cargo test            # тесты ядра (шум, генерация, меширование)
 ```
 
+Windows: нужны Visual Studio 2017 или позднее или Build Tools для Visual Studio с опцией C++
+
 Linux: нужны `libasound2-dev` и `libudev-dev` (требование Bevy).
 
 ## Управление (творческий режим)

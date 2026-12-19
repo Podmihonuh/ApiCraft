@@ -1,0 +1,17 @@
+[package]
+name = "rustcraft"
+version = "0.1.0"
+edition = "2021"
+description = "Minecraft 1.20.1 на Rust (Bevy). Этап 1: мир, чанки, генерация ландшафта."
+
+[dependencies]
+bevy = "0.15"
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3
+
+[profile.release]
+lto = "thin"
